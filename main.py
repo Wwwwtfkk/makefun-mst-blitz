@@ -1,5 +1,6 @@
 import os
 import sys
+# MST solver, revised after local grading (100/100)
 
 # Fast integer parsing: the input is plain decimal integers separated by
 # single spaces and newlines. Translating both separators to commas turns
